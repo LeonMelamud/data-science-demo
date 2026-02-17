@@ -1,0 +1,15 @@
+# Feasibility Tool Configuration
+
+azure_openai_connection:
+  azure_deployment: "gpt-4o-mini"
+  azure_endpoint: "https://demo-endpoint.openai.azure.com/"
+  api_version: "2025-04-01-preview"
+  api_key: "demo-api-key"
+  max_retries: 3
+
+report_generation:
+  data_dictionary_path: "./tests/example/data/data_dictionary.xlsx"
+  risk_model_path: "./tests/example/data/data_dictionary.xlsx"
+  sample_files_folder: "./tests/example/data/"
+  client_name: "DemoClient"
+  output_path: "./tests/example/outputs/"
