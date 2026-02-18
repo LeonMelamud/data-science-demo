@@ -1,0 +1,19 @@
+country_code,country_name,risk_level
+US,United States,low
+GB,United Kingdom,low
+DE,Germany,low
+FR,France,low
+JP,Japan,low
+ES,Spain,low
+BR,Brazil,medium
+CN,China,medium
+AE,United Arab Emirates,medium
+RU,Russia,high
+KP,North Korea,very_high
+IR,Iran,very_high
+SY,Syria,very_high
+PY,Paraguay,medium
+HK,Hong Kong,low
+SG,Singapore,low
+CH,Switzerland,low
+PT,Portugal,low

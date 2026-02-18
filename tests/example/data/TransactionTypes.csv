@@ -1,0 +1,9 @@
+type_code,type_name,category
+WIRE_OUT,Outgoing Wire Transfer,wire
+WIRE_IN,Incoming Wire Transfer,wire
+ACH,ACH Transfer,electronic
+CHECK,Check Deposit,paper
+CASH_DEP,Cash Deposit,cash
+CASH_WD,Cash Withdrawal,cash
+INT_XFER,Internal Transfer,internal
+FX,Foreign Exchange,fx

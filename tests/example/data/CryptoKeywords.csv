@@ -1,0 +1,9 @@
+keyword_id,keyword,severity
+KW001,bitcoin,high
+KW002,crypto wallet,high
+KW003,ethereum,high
+KW004,blockchain transfer,medium
+KW005,mining pool,medium
+KW006,defi,medium
+KW007,NFT purchase,low
+KW008,stablecoin,medium

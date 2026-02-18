@@ -1,0 +1,11 @@
+customer_id,full_name,country_code,account_type,risk_score,onboarding_date,is_active
+CUST001,Alice Johnson,US,individual,25,2023-01-15,true
+CUST002,Bob Smith,GB,individual,40,2023-03-22,true
+CUST003,Acme Corp,DE,corporate,60,2022-11-01,true
+CUST004,Carlos Mendez,BR,individual,55,2023-06-10,true
+CUST005,Fatima Al-Rashid,AE,corporate,70,2022-08-05,true
+CUST006,Yuki Tanaka,JP,individual,15,2024-01-20,true
+CUST007,Ivan Petrov,RU,individual,85,2021-05-18,false
+CUST008,Maria Garcia,ES,individual,30,2023-09-12,true
+CUST009,Wei Zhang,CN,corporate,50,2022-12-03,true
+CUST010,Jean Dupont,FR,individual,20,2024-02-28,true
